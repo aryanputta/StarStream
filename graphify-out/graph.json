@@ -1,0 +1,79 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "telemetry.hpp",
+      "file_type": "code",
+      "source_file": "include/telemetry.hpp",
+      "source_location": "L1",
+      "id": "include_telemetry_hpp",
+      "community": 2,
+      "norm_label": "telemetry.hpp"
+    },
+    {
+      "label": "ring_buffer.hpp",
+      "file_type": "code",
+      "source_file": "include/ring_buffer.hpp",
+      "source_location": "L1",
+      "id": "include_ring_buffer_hpp",
+      "community": 0,
+      "norm_label": "ring_buffer.hpp"
+    },
+    {
+      "label": "RingBuffer",
+      "file_type": "code",
+      "source_file": "include/ring_buffer.hpp",
+      "source_location": "L8",
+      "id": "ring_buffer_ringbuffer",
+      "community": 0,
+      "norm_label": "ringbuffer"
+    },
+    {
+      "label": "main.cpp",
+      "file_type": "code",
+      "source_file": "src/main.cpp",
+      "source_location": "L1",
+      "id": "src_main_cpp",
+      "community": 1,
+      "norm_label": "main.cpp"
+    },
+    {
+      "label": "main()",
+      "file_type": "code",
+      "source_file": "src/main.cpp",
+      "source_location": "L16",
+      "id": "main_main",
+      "community": 1,
+      "norm_label": "main()"
+    }
+  ],
+  "links": [
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "include/ring_buffer.hpp",
+      "source_location": "L8",
+      "weight": 1.0,
+      "_src": "include_ring_buffer_hpp",
+      "_tgt": "ring_buffer_ringbuffer",
+      "source": "include_ring_buffer_hpp",
+      "target": "ring_buffer_ringbuffer",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/main.cpp",
+      "source_location": "L16",
+      "weight": 1.0,
+      "_src": "src_main_cpp",
+      "_tgt": "main_main",
+      "source": "src_main_cpp",
+      "target": "main_main",
+      "confidence_score": 1.0
+    }
+  ],
+  "hyperedges": []
+}

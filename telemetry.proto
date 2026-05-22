@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+message SatelliteTelemetry {
+  uint32 satellite_id = 1;
+  uint64 timestamp_ms = 2;
+  double battery_pct = 3;
+  double temperature_c = 4;
+  double link_margin_db = 5;
+  uint32 packets_sent = 6;
+}
+
